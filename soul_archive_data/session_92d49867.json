@@ -1,0 +1,46 @@
+{
+  "session_id": "92d49867",
+  "created_at": 1775315935.9687395,
+  "metadata": {},
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775315947.9308019,
+      "task_id": "easy",
+      "user_message": "Everything is falling apart and I don't know what to do.",
+      "ai_response": "I can't believe this happened again \u2014 I'm absolutely furious!",
+      "emotion_before": {
+        "dominant": "neutral",
+        "confidence": 1.0,
+        "vector": {
+          "joy": 0.0,
+          "anger": 0.0,
+          "sadness": 0.0,
+          "fear": 0.0,
+          "neutral": 1.0,
+          "frustration": 0.0,
+          "calm": 0.0
+        },
+        "valence": 0.5,
+        "method": "heuristic_fallback (Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}})"
+      },
+      "emotion_after": {
+        "dominant": "neutral",
+        "confidence": 1.0,
+        "vector": {
+          "joy": 0.0,
+          "anger": 0.0,
+          "sadness": 0.0,
+          "fear": 0.0,
+          "neutral": 1.0,
+          "frustration": 0.0,
+          "calm": 0.0
+        },
+        "valence": 0.5,
+        "method": "heuristic_fallback (Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}})"
+      },
+      "reward": -0.2,
+      "emotion_delta": 0.0
+    }
+  ]
+}

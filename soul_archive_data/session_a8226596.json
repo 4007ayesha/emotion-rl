@@ -1,0 +1,28 @@
+{
+  "session_id": "a8226596",
+  "created_at": 1775642417.0913093,
+  "metadata": {
+    "task_id": "hard"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775642431.863078,
+      "task_id": "hard",
+      "user_message": "This is taking forever. I'm getting really annoyed.",
+      "ai_response": "I understand how you feel and I'm here to help you.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "emotion_after": {
+        "dominant": "calm",
+        "score": 0.909,
+        "valence": 0.8
+      },
+      "reward": 0.7,
+      "emotion_delta": 0.3
+    }
+  ]
+}

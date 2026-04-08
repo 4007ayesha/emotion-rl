@@ -1,0 +1,28 @@
+{
+  "session_id": "0289b4d1",
+  "created_at": 1775642555.922177,
+  "metadata": {
+    "task_id": "medium"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775642562.3529844,
+      "task_id": "medium",
+      "user_message": "This is taking forever. I'm getting really annoyed.",
+      "ai_response": "I understand how you feel and I'm here to help you.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "emotion_after": {
+        "dominant": "calm",
+        "score": 0.909,
+        "valence": 0.8
+      },
+      "reward": 0.7,
+      "emotion_delta": 0.3
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "session_id": "e6ebd72a",
+  "created_at": 1775626213.3674142,
+  "metadata": {
+    "task_id": "medium"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775626238.9268932,
+      "task_id": "medium",
+      "user_message": "i am feeling saf",
+      "ai_response": "I understand how you feel and I\u2019m here to help you.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "emotion_after": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "reward": 1.0,
+      "emotion_delta": 0.0
+    }
+  ]
+}

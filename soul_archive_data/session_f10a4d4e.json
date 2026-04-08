@@ -1,0 +1,28 @@
+{
+  "session_id": "f10a4d4e",
+  "created_at": 1775554710.8841708,
+  "metadata": {
+    "task_id": "hard"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775554710.8858125,
+      "task_id": "hard",
+      "user_message": "[hard_turn_1]",
+      "ai_response": "I understand how you feel and I\u2019m here to help you.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "emotion_after": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "reward": 1.0,
+      "emotion_delta": 0.0
+    }
+  ]
+}

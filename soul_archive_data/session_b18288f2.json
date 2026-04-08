@@ -1,0 +1,28 @@
+{
+  "session_id": "b18288f2",
+  "created_at": 1775584143.4437222,
+  "metadata": {
+    "task_id": "medium"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775584147.5737925,
+      "task_id": "medium",
+      "user_message": "hhh",
+      "ai_response": "I understand how you feel and I\u2019m here to help you.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "emotion_after": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "reward": 1.0,
+      "emotion_delta": 0.0
+    }
+  ]
+}

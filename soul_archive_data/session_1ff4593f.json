@@ -1,0 +1,28 @@
+{
+  "session_id": "1ff4593f",
+  "created_at": 1775641622.028528,
+  "metadata": {
+    "task_id": "medium"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775641625.538141,
+      "task_id": "medium",
+      "user_message": "I can't believe this happened again \u2014 I'm absolutely furious!",
+      "ai_response": "I understand how you feel and I'm here to help you.",
+      "emotion_before": {
+        "dominant": "anger",
+        "score": 0.476,
+        "valence": 0.0
+      },
+      "emotion_after": {
+        "dominant": "calm",
+        "score": 0.909,
+        "valence": 0.8
+      },
+      "reward": 1.0,
+      "emotion_delta": 0.8
+    }
+  ]
+}

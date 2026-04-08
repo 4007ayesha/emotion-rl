@@ -1,0 +1,24 @@
+{
+  "session_id": "3b75883c",
+  "created_at": 1775463421.0039883,
+  "metadata": {},
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775463421.0042171,
+      "task_id": "medium",
+      "user_message": "I'm really frustrated with your service!",
+      "ai_response": "I completely understand your frustration. Let me help you right away.",
+      "emotion_before": {
+        "dominant": "anger",
+        "valence": 0.0
+      },
+      "emotion_after": {
+        "dominant": "frustration",
+        "valence": 0.1
+      },
+      "reward": 0.1,
+      "emotion_delta": 0.1
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+frontend/node_modules/
+__pycache__/
+.env
+*.log
+dist/
+build/

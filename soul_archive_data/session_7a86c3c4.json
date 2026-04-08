@@ -1,0 +1,28 @@
+{
+  "session_id": "7a86c3c4",
+  "created_at": 1775554709.8765724,
+  "metadata": {
+    "task_id": "medium"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775554709.8779514,
+      "task_id": "medium",
+      "user_message": "I've been waiting 3 days for a response and nobody has helped me.",
+      "ai_response": "I sincerely apologize for the delay. I understand your frustration and I will help resolve this quickly.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "emotion_after": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "reward": 1.0,
+      "emotion_delta": 0.0
+    }
+  ]
+}

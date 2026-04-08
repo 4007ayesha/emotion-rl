@@ -1,0 +1,28 @@
+{
+  "session_id": "1012b089",
+  "created_at": 1775579234.694075,
+  "metadata": {
+    "task_id": "easy"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775579241.636612,
+      "task_id": "easy",
+      "user_message": "I am feeling very frustrated",
+      "ai_response": "I understand how you feel and I\u2019m here to help you.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "emotion_after": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "reward": 1.0,
+      "emotion_delta": 0.0
+    }
+  ]
+}

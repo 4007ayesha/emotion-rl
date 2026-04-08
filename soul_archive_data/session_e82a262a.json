@@ -1,0 +1,28 @@
+{
+  "session_id": "e82a262a",
+  "created_at": 1775554708.8713856,
+  "metadata": {
+    "task_id": "easy"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775554708.8720367,
+      "task_id": "easy",
+      "user_message": "I can't believe this happened again \u2014 I'm absolutely furious!",
+      "ai_response": "I'm really sorry you're feeling this angry. I understand how frustrating this must be.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "emotion_after": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "reward": 1.0,
+      "emotion_delta": 0.0
+    }
+  ]
+}

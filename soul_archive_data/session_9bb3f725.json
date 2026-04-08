@@ -1,0 +1,48 @@
+{
+  "session_id": "9bb3f725",
+  "created_at": 1775639162.5430791,
+  "metadata": {
+    "task_id": "medium"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775639181.8979704,
+      "task_id": "medium",
+      "user_message": "i feel frustated",
+      "ai_response": "I understand. Let me assist you with that.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "confidence": 1.0,
+        "vector": {
+          "joy": 0.0,
+          "anger": 0.0,
+          "sadness": 0.0,
+          "fear": 0.0,
+          "neutral": 1.0,
+          "frustration": 0.0,
+          "calm": 0.0
+        },
+        "valence": 0.5,
+        "method": "heuristic_fallback (Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}})"
+      },
+      "emotion_after": {
+        "dominant": "calm",
+        "confidence": 0.909,
+        "vector": {
+          "joy": 0.0,
+          "anger": 0.0,
+          "sadness": 0.0,
+          "fear": 0.0,
+          "neutral": 0.091,
+          "frustration": 0.0,
+          "calm": 0.909
+        },
+        "valence": 0.8,
+        "method": "heuristic_fallback (Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}})"
+      },
+      "reward": 0.3,
+      "emotion_delta": 0.3
+    }
+  ]
+}

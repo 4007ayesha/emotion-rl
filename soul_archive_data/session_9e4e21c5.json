@@ -1,0 +1,28 @@
+{
+  "session_id": "9e4e21c5",
+  "created_at": 1775642387.474115,
+  "metadata": {
+    "task_id": "easy"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775642391.4196577,
+      "task_id": "easy",
+      "user_message": "hii",
+      "ai_response": "I understand how you feel and I'm here to help you.",
+      "emotion_before": {
+        "dominant": "neutral",
+        "score": 1.0,
+        "valence": 0.5
+      },
+      "emotion_after": {
+        "dominant": "calm",
+        "score": 0.909,
+        "valence": 0.8
+      },
+      "reward": 0.7,
+      "emotion_delta": 0.3
+    }
+  ]
+}

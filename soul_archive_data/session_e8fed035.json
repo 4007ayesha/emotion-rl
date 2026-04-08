@@ -1,0 +1,28 @@
+{
+  "session_id": "e8fed035",
+  "created_at": 1775658376.593404,
+  "metadata": {
+    "task_id": "medium"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": 1775658394.5888062,
+      "task_id": "medium",
+      "user_message": "i feel angry and sad",
+      "ai_response": "I understand how you feel and I'm here to help you.",
+      "emotion_before": {
+        "dominant": "sadness",
+        "score": 0.8,
+        "valence": 0.3
+      },
+      "emotion_after": {
+        "dominant": "calm",
+        "score": 0.9,
+        "valence": 0.8
+      },
+      "reward": 1.0,
+      "emotion_delta": 0.5
+    }
+  ]
+}
